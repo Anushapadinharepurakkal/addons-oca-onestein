@@ -26,3 +26,7 @@
 .btn.fab {
     font-weight: 900;
 }
+/* Restore normal line-height for .fa-lg (FA6 all.css sets 0.05em; */
+.fa.fa-lg {
+    line-height: 1;
+}
